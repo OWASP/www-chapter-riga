@@ -1,0 +1,28 @@
+leaders:
+  - name: Andrey Gubarev
+    email: andrey.gubarev@owasp.org
+    github: andgubarev
+  - name: Jurijs Rapoports
+    email: jurijs.rapoports@owasp.org
+  - name: Vladislavs Kolosovs
+    email: vladislavs.kolosovs@owasp.org
+    github: vlakol
+location:
+  country: Latvia
+  country_code: LV
+  region: Latvia
+  city: Riga
+  latitude: 56.9493977
+  longitude: 24.1051846
+meetup_group: owasp-riga-chapter
+name: OWASP Riga
+repositories:
+  - name: www-chapter-riga
+    url: https://github.com/OWASP/www-chapter-riga
+    description: OWASP Foundation Web Repository
+tags:
+  - OWASP
+  - Riga
+  - Chapter
+  - Latvia
+website: https://owasp.org/www-chapter-riga
