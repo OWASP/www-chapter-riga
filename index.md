@@ -82,4 +82,4 @@ OWASP Riga Chapter upcoming and past events can also be found on our Meetup page
 
 https://www.meetup.com/owasp-riga-chapter/
 
-Please follow OWASP Riga on LinkedIn and Meetup or join our Mailing List to be notified as soon as new event dates and location
+Please follow OWASP Riga on LinkedIn and Meetup or join our Mailing List to be notified as soon as new event dates and locations are announced.
